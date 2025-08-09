@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptologik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Cryptologik</div>
+        <nav>
+            <a href="#" id="miners-tab" class="active">Miners</a>
+            <a href="#" id="marketplace-tab">Marketplace</a>
+            <a href="#">Wallet</a>
+        </nav>
+    </header>
+    <main>
+        <div class="profile-section">
+            <img src="https://api.dicebear.com/7.x/identicon/svg?seed=J713" alt="Avatar" class="avatar">
+            <div class="profile-info">
+                <div class="profile-username">J713</div>
+                <div class="profile-balance">Wallet: <span id="wallet-balance">1000</span> USDT</div>
+            </div>
+        </div>
+        <div class="user-greeting">
+            <span>Welcome to Cryptologik!</span>
+        </div>
+        <h2 class="page-title" id="miners-title">My Miners</h2>
+        <div class="miners-grid" id="miners-grid" style="display:none;"></div>
+        <div id="marketplace" style="display:none;">
+            <h2 class="page-title">Marketplace</h2>
+            <div class="miners-grid">
+                <div class="miner-card">
+                    <div class="miner-img miner-anim miner1"></div>
+                    <div class="miner-info">
+                        <h3>Miner #1</h3>
+                        <p>Hashrate: 100 TH/s</p>
+                        <p class="miner-price">Price: 400 USDT</p>
+                        <button class="btn-primary buy-btn" data-miner="1">Buy</button>
+                    </div>
+                </div>
+                <div class="miner-card">
+                    <div class="miner-img miner-anim miner2"></div>
+                    <div class="miner-info">
+                        <h3>Miner #2</h3>
+                        <p>Hashrate: 80 TH/s</p>
+                        <p class="miner-price">Price: 300 USDT</p>
+                        <button class="btn-primary buy-btn" data-miner="2">Buy</button>
+                    </div>
+                </div>
+                <div class="miner-card">
+                    <div class="miner-img miner-anim miner3"></div>
+                    <div class="miner-info">
+                        <h3>Miner #3</h3>
+                        <p>Hashrate: 60 TH/s</p>
+                        <p class="miner-price">Price: 200 USDT</p>
+                        <button class="btn-primary buy-btn" data-miner="3">Buy</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Miner Details Modal -->
+        <div id="miner-modal" class="modal" style="display:none;">
+            <div class="modal-content">
+                <span class="close-modal" id="close-modal">&times;</span>
+                <div id="modal-body"></div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy;2025,All rights reserved.<br>by J713</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

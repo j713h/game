@@ -1,0 +1,2 @@
+# Cryptologic
+bitcoin miner

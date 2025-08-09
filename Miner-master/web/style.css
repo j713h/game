@@ -1,0 +1,230 @@
+/* Profile section */
+.profile-section {
+    display: flex;
+    align-items: center;
+    background: #23262F;
+    border-radius: 12px;
+    padding: 18px 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+.avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    margin-right: 18px;
+    border: 2px solid #FFD600;
+    background: #fff;
+}
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.profile-username {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #FFD600;
+}
+.profile-balance {
+    color: #F3F4F6;
+    font-size: 1em;
+}
+
+/* Miner price */
+.miner-price {
+    color: #FFD600;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+/* Miner animation (simple shimmer) */
+.miner-anim {
+    position: relative;
+    overflow: hidden;
+}
+.miner1 {
+    background: linear-gradient(135deg, #FFD600 60%, #23262F 100%);
+    animation: shimmer 2s infinite linear;
+}
+.miner2 {
+    background: linear-gradient(135deg, #00E5FF 60%, #23262F 100%);
+    animation: shimmer 2.2s infinite linear;
+}
+.miner3 {
+    background: linear-gradient(135deg, #00FF94 60%, #23262F 100%);
+    animation: shimmer 2.4s infinite linear;
+}
+@keyframes shimmer {
+    0% { filter: brightness(1); }
+    50% { filter: brightness(1.2); }
+    100% { filter: brightness(1); }
+}
+
+/* Modal styles */
+.modal {
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.5);
+    align-items: center;
+    justify-content: center;
+}
+.modal-content {
+    background: #23262F;
+    padding: 32px 24px;
+    border-radius: 16px;
+    min-width: 320px;
+    max-width: 90vw;
+    color: #F3F4F6;
+    position: relative;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+}
+.close-modal {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    font-size: 2em;
+    color: #FFD600;
+    cursor: pointer;
+}
+/* User greeting section */
+.user-greeting {
+    background: #23262F;
+    color: #FFD600;
+    padding: 18px 0;
+    border-radius: 10px;
+    margin-bottom: 28px;
+    font-size: 1.2em;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+body {
+    background: #181A20;
+    color: #F3F4F6;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #23262F;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.logo {
+    font-size: 2em;
+    font-weight: bold;
+    color: #FFD600;
+    letter-spacing: 2px;
+}
+nav a {
+    color: #F3F4F6;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 1.1em;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: border 0.2s;
+}
+nav a.active, nav a:hover {
+    border-bottom: 2px solid #FFD600;
+}
+
+main {
+    max-width: 1100px;
+    margin: 40px auto 0 auto;
+    padding: 0 20px 40px 20px;
+}
+.page-title {
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: #FFD600;
+    text-align: left;
+}
+.miners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+.miner-card {
+    background: #23262F;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px 20px 16px;
+    transition: transform 0.15s;
+}
+.miner-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+}
+.miner-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    object-fit: contain; /* Ensures images fit nicely */
+    background: none;    /* Remove background for images */
+}
+.miner-info h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.3em;
+    color: #FFD600;
+}
+.miner-info p {
+    margin: 0 0 16px 0;
+    color: #F3F4F6;
+    font-size: 1.1em;
+}
+.btn-primary {
+    background: #FFD600;
+    color: #23262F;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 28px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.btn-primary:hover {
+    background: #FFC400;
+}
+
+footer {
+    background: #23262F;
+    color: #888;
+    text-align: center;
+    padding: 18px 0 12px 0;
+    font-size: 1em;
+    margin-top: 40px;
+    border-top: 1px solid #23262F;
+}
+.login-card {
+    background: #23262F;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    padding: 40px 32px;
+    max-width: 350px;
+    margin: 60px auto 40px auto;
+    text-align: center;
+}
+#login-section input[type="text"] {
+    width: 80%;
+    padding: 10px;
+    margin: 18px 0 24px 0;
+    border-radius: 8px;
+    border: 1px solid #FFD600;
+    font-size: 1em;
+}
